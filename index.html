@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kaveri Kitchen &amp; Roastery | Artisanal Indian Bistro &amp; Specialty Coffee in Indiranagar, Bengaluru</title>
+    <meta
+      name="description"
+      content="Kaveri Kitchen & Roastery is an upscale neighbourhood café and wood-fired Indian bistro in Indiranagar, Bengaluru. Enjoy single-origin Chikmagalur coffee, artisanal small plates, wood-fired mains, and courtyard dining."
+    />
+    <meta
+      name="keywords"
+      content="Kaveri Kitchen & Roastery, Indiranagar cafe, Bengaluru specialty coffee, Chikmagalur coffee, Indian bistro Bengaluru, wood-fired kitchen, pet friendly cafe Indiranagar"
+    />
+    <meta name="theme-color" content="#181412" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="restaurant.restaurant" />
+    <meta
+      property="og:title"
+      content="Kaveri Kitchen & Roastery — Indiranagar, Bengaluru"
+    />
+    <meta
+      property="og:description"
+      content="Single-origin Chikmagalur coffee, wood-fired South & coastal Indian plates, and sunlit courtyard dining in Indiranagar."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=1200&q=85"
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Editorial Typography: Playfair Display + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Restaurant JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Kaveri Kitchen & Roastery",
+        "description": "Artisanal Indian bistro and specialty Chikmagalur coffee roastery in Indiranagar, Bengaluru.",
+        "image": "https://images.unsplash.com/photo-1561522983-385a76fbb4cb?auto=format&fit=crop&w=1200&q=85",
+        "servesCuisine": ["Indian", "Contemporary South Indian", "Specialty Coffee", "Bakery"],
+        "priceRange": "₹₹",
+        "currenciesAccepted": "INR",
+        "telephone": "+91-80-4123-8900",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "742, 12th Main Road, HAL 2nd Stage, Indiranagar",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "KA",
+          "postalCode": "560038",
+          "addressCountry": "IN"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "08:00",
+            "closes": "23:00"
+          }
+        ],
+        "acceptsReservations": true,
+        "menu": "#menu"
+      }
+    </script>
+  </head>
+  <body class="bg-cream text-espresso antialiased selection:bg-terracotta/20 selection:text-espresso">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
